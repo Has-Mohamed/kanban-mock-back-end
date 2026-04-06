@@ -1,0 +1,204 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Design system architecture",
+      "description": "Plan the overall system architecture including microservices, databases, and API gateway patterns.",
+      "column": "review",
+      "createdAt": "2026-04-01T09:00:00Z",
+      "position": 1536
+    },
+    {
+      "id": "2",
+      "title": "Create wireframes for dashboard",
+      "description": "Design low-fidelity wireframes for the main dashboard view with key metrics and navigation.",
+      "column": "review",
+      "createdAt": "2026-04-01T09:15:00Z",
+      "position": 512
+    },
+    {
+      "id": "3",
+      "title": "Define API contracts",
+      "description": "Document REST API endpoints, request/response schemas, and authentication requirements.",
+      "column": "backlog",
+      "createdAt": "2026-04-01T09:30:00Z",
+      "position": 2048
+    },
+    {
+      "id": "4",
+      "title": "Research caching strategy",
+      "description": "Evaluate Redis vs Memcached for session and data caching. Consider CDN integration.",
+      "column": "backlog",
+      "createdAt": "2026-04-01T09:45:00Z",
+      "position": 3072
+    },
+    {
+      "id": "5",
+      "title": "Plan database migrations",
+      "description": "Set up migration scripts for PostgreSQL schema changes with rollback support.",
+      "column": "backlog",
+      "createdAt": "2026-04-01T10:00:00Z",
+      "position": 4096
+    },
+    {
+      "id": "6",
+      "title": "Security audit checklist",
+      "description": "Create comprehensive security audit checklist covering OWASP top 10 vulnerabilities.",
+      "column": "backlog",
+      "createdAt": "2026-04-01T10:15:00Z",
+      "position": 5120
+    },
+    {
+      "id": "7",
+      "title": "Implement user authentication 1",
+      "description": "Build JWT-based authentication flow with login, registration, and token refresh.",
+      "column": "in-progress",
+      "createdAt": "2026-04-02T08:00:00Z",
+      "position": 2048
+    },
+    {
+      "id": "8",
+      "title": "Build notification service",
+      "description": "Create real-time notification system using WebSockets for instant push notifications.",
+      "column": "review",
+      "createdAt": "2026-04-02T08:30:00Z",
+      "position": 1024
+    },
+    {
+      "id": "9",
+      "title": "Develop search functionality",
+      "description": "Implement full-text search with Elasticsearch integration and result highlighting.",
+      "column": "done",
+      "createdAt": "2026-04-02T09:00:00Z",
+      "position": 1024
+    },
+    {
+      "id": "10",
+      "title": "Create data export module",
+      "description": "Build CSV and PDF export functionality for reports with customizable column selection.",
+      "column": "in-progress",
+      "createdAt": "2026-04-02T09:30:00Z",
+      "position": 1024
+    },
+    {
+      "id": "11",
+      "title": "Set up CI/CD pipeline",
+      "description": "Configure GitHub Actions workflow with automated testing, linting, and deployment stages.",
+      "column": "review",
+      "createdAt": "2026-04-02T10:00:00Z",
+      "position": 3072
+    },
+    {
+      "id": "12",
+      "title": "Implement file upload service",
+      "description": "Build multi-part file upload with progress tracking, validation, and S3 storage.",
+      "column": "backlog",
+      "createdAt": "2026-04-02T10:30:00Z",
+      "position": 2560
+    },
+    {
+      "id": "13",
+      "title": "Code review: payment module",
+      "description": "Review the payment integration module for security best practices and error handling.",
+      "column": "review",
+      "createdAt": "2026-04-03T08:00:00Z",
+      "position": 4096
+    },
+    {
+      "id": "14",
+      "title": "Review analytics dashboard PR",
+      "description": "Check the analytics dashboard pull request for performance issues and code quality.",
+      "column": "done",
+      "createdAt": "2026-04-03T08:30:00Z",
+      "position": 2048
+    },
+    {
+      "id": "15",
+      "title": "QA: user profile features",
+      "description": "Test user profile editing, avatar upload, and preference saving across different browsers.\ntest",
+      "column": "review",
+      "createdAt": "2026-04-03T09:00:00Z",
+      "position": 3584
+    },
+    {
+      "id": "16",
+      "title": "Review API rate limiting",
+      "description": "Verify rate limiting implementation handles edge cases and returns proper HTTP 429 responses.",
+      "column": "done",
+      "createdAt": "2026-04-03T09:30:00Z",
+      "position": 5632
+    },
+    {
+      "id": "17",
+      "title": "Test email template rendering",
+      "description": "Validate email templates render correctly across Gmail, Outlook, and Apple Mail clients.",
+      "column": "review",
+      "createdAt": "2026-04-03T10:00:00Z",
+      "position": 2560
+    },
+    {
+      "id": "18",
+      "title": "Review accessibility compliance",
+      "description": "Audit all UI components for WCAG 2.1 AA compliance including keyboard navigation.",
+      "column": "review",
+      "createdAt": "2026-04-03T10:30:00Z",
+      "position": 7168
+    },
+    {
+      "id": "19",
+      "title": "Deploy landing page",
+      "description": "Successfully deployed the marketing landing page with A/B test variants.",
+      "column": "review",
+      "createdAt": "2026-04-04T08:00:00Z",
+      "position": 8192
+    },
+    {
+      "id": "20",
+      "title": "Set up monitoring alerts",
+      "description": "Configured Datadog alerts for CPU usage, memory, error rates, and response times.",
+      "column": "review",
+      "createdAt": "2026-04-04T08:30:00Z",
+      "position": 9216
+    },
+    {
+      "id": "21",
+      "title": "Migrate legacy database",
+      "description": "Completed migration of 2M+ records from MySQL to PostgreSQL with zero downtime.",
+      "column": "review",
+      "createdAt": "2026-04-04T09:00:00Z",
+      "position": 10240
+    },
+    {
+      "id": "22",
+      "title": "Implement dark mode",
+      "description": "Added system-preference-aware dark mode with manual toggle and persistence.",
+      "column": "done",
+      "createdAt": "2026-04-04T09:30:00Z",
+      "position": 4096
+    },
+    {
+      "id": "23",
+      "title": "Optimize image pipeline",
+      "description": "Set up automatic image compression, WebP conversion, and responsive srcset generation.",
+      "column": "done",
+      "createdAt": "2026-04-04T10:00:00Z",
+      "position": 5120
+    },
+    {
+      "id": "24",
+      "title": "Write onboarding documentation",
+      "description": "Created comprehensive developer onboarding guide with setup scripts and FAQs.",
+      "column": "done",
+      "createdAt": "2026-04-04T10:30:00Z",
+      "position": 6144
+    },
+    {
+      "title": "new task",
+      "description": "tesssssssst",
+      "column": "backlog",
+      "id": "OhzHkmSLrg4",
+      "createdAt": "2026-04-06T16:17:21.315Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
